@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Sean E. Carpenter - Resume</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.17in 0.6in 0.2in 0.56in;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, 'Arial MT', Helvetica, sans-serif;
+    font-size: 10pt;
+    line-height: 1.25;
+    color: #111;
+    max-width: 7.34in;
+    margin: 0 auto;
+    padding: 12px 0;
+  }
+
+  /* Title - Name */
+  .name {
+    text-align: center;
+    font-size: 20pt;
+    font-weight: bold;
+    margin-bottom: 2px;
+    padding-top: 4px;
+  }
+
+  /* Contact line */
+  .contact {
+    text-align: center;
+    font-size: 10pt;
+    margin-bottom: 10px;
+    color: #111;
+  }
+  .contact a { color: #111; text-decoration: none; }
+
+  /* Section headings */
+  h1 {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 3px;
+    padding-left: 0;
+  }
+
+  /* Company + location row */
+  .company-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    font-weight: bold;
+    margin-top: 6px;
+    padding-left: 7px;
+  }
+  .company-row .company { font-weight: bold; }
+  .company-row .location { font-weight: bold; text-align: right; white-space: nowrap; }
+
+  /* Title + dates row */
+  .title-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    font-weight: bold;
+    padding-left: 7px;
+    margin-bottom: 2px;
+  }
+  .title-row .jobtitle { font-weight: bold; }
+  .title-row .dates { font-weight: bold; text-align: right; white-space: nowrap; }
+
+  /* Sub-section headers within a job */
+  .subsection {
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 5px;
+    margin-bottom: 2px;
+    padding-left: 7px;
+  }
+
+  /* Bullet lists */
+  ul {
+    margin: 1px 0 2px 24px;
+    padding-left: 8px;
+  }
+  li {
+    font-size: 10pt;
+    margin-bottom: 1.5px;
+    line-height: 1.22;
+  }
+
+  /* Skills section - inline style */
+  .skills-list {
+    margin: 1px 0 2px 24px;
+    padding-left: 8px;
+    list-style-type: disc;
+  }
+  .skills-list li { margin-bottom: 1px; }
+  .skills-list .cat { font-weight: bold; }
+
+  /* Summary paragraph */
+  .summary {
+    padding-left: 7px;
+    padding-right: 4px;
+    margin-bottom: 2px;
+    line-height: 1.25;
+  }
+
+  /* Metrics row */
+  .metrics {
+    padding-left: 7px;
+    font-size: 9.5pt;
+    color: #333;
+    margin-top: 3px;
+    margin-bottom: 2px;
+  }
+
+  /* Personal projects sub-header */
+  .project-header {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-top: 4px;
+    padding-left: 7px;
+  }
+
+  /* Education */
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    font-weight: bold;
+    padding-left: 7px;
+  }
+  .edu-detail {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    padding-left: 7px;
+  }
+  .edu-detail .degree { font-weight: bold; }
+  .edu-detail .year { font-weight: normal; text-align: right; }
+
+  /* Print styles */
+  @media print {
+    body { padding: 0; max-width: none; }
+    .page-break { page-break-before: always; }
+  }
+</style>
+</head>
+<body>
+
+<div class="name">Sean E. Carpenter</div>
+<div class="contact">sean.elias.carpenter@gmail.com &nbsp;|&nbsp; 978.317.6416 &nbsp;|&nbsp; North Reading, MA 01864</div>
+
+<!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+<h1>Professional Summary</h1>
+<div class="summary">
+Technical leader and platform architect with 10+ years of experience driving engineering teams, strategic platform decisions, and AI-integrated systems on Azure. Led the architecture and delivery of an enterprise IoT agent orchestration platform from POC to production, personally selected by leadership over two senior architects to own the initiative. Mentored 12 engineers through hands-on code review and pairing, established coding standards and testing strategies adopted org-wide, and partnered with product owners, security advisors, and DevOps to align technical decisions with business goals. Passionate about building high-performing teams that leverage AI agents, automation, and disciplined engineering practices to ship faster with less risk.
+</div>
+
+<!-- ==================== TECHNICAL SKILLS ==================== -->
+<h1>Technical Skills</h1>
+<ul class="skills-list">
+  <li><span class="cat">AI &amp; Agentic Systems:</span> LLM integration (OpenAI/GPT-4o, Ollama), RAG pipelines, vector search (Qdrant), GitHub Copilot agent authoring, prompt engineering, autonomous agent orchestration</li>
+  <li><span class="cat">Cloud &amp; Infrastructure:</span> Azure (AKS, App Service, Key Vault, IoT Hub, Event Hub, Service Bus), Terraform, Kubernetes, Docker, CI/CD (Azure DevOps, GitHub Actions, SonarQube, CodeQL), OpenTelemetry</li>
+  <li><span class="cat">Backend:</span> .NET 10, C#, Clean Architecture, CQRS/MediatR, Entity Framework Core, MQTT/EMQX, SignalR, mTLS, ABAC/RBAC</li>
+  <li><span class="cat">Frontend:</span> React 19, Angular, TypeScript, Blazor, Tailwind CSS</li>
+  <li><span class="cat">Data:</span> SQL Server, PostgreSQL, Cosmos DB, MongoDB, Elasticsearch, Azure Data Explorer</li>
+</ul>
+
+<!-- ==================== EMPLOYMENT HISTORY ==================== -->
+<h1>Employment History</h1>
+
+<!-- Schneider Electric -->
+<div class="company-row">
+  <span class="company">Schneider Electric</span>
+  <span class="location">Andover, MA</span>
+</div>
+<div class="title-row">
+  <span class="jobtitle">Tech Lead &amp; Senior Software Engineer</span>
+  <span class="dates">April 2021 – Present</span>
+</div>
+
+<div class="subsection">Connectors Platform: Autonomous Agent Orchestration System (Sole Architect)</div>
+<ul>
+  <li>Selected by leadership over two senior architects to own the organization's most strategic platform. Took a proof-of-concept and drove it to production, making technology selection decisions (AKS over App Service, EMQX over Azure IoT Hub, Terraform over Bicep) aligned with the team's operational capabilities and long-term maintainability</li>
+  <li>Designed the agent orchestration architecture, including async provisioning, heartbeat monitoring, and graceful lifecycle management. This enabled the platform to autonomously manage distributed IoT agents without manual intervention</li>
+  <li>Partnered with security advisors to implement zero-trust security (mTLS, managed identity RBAC, NIST SP 800-53 audit logging). Passed security review with zero findings and unblocked deployment into regulated enterprise environments</li>
+  <li>Engineered infrastructure-as-code (14 Terraform modules, 6 environments) that reduced new environment provisioning from days of manual setup to a single pipeline run. This eliminated a recurring DevOps bottleneck</li>
+  <li>Stood up end-to-end observability (OpenTelemetry, Serilog, Azure Monitor) and authored runbooks. The team can now self-serve on production triage instead of escalating for every incident</li>
+  <li>Established CI/CD pipelines with automated quality gates (SonarQube, CodeQL) and achieved a 7x Docker build speedup. This accelerated release cadence from weekly to on-demand and removed a key source of developer frustration</li>
+</ul>
+
+<div class="subsection">AI Agent Tooling &amp; Team Enablement</div>
+<ul>
+  <li>Identified that teams were spending hours manually configuring AI coding agents. Created autonomous agent generators that scan codebases and produce role-based Copilot agents in minutes, then drove adoption across multiple engineering teams</li>
+  <li>Championed AI-assisted code quality by building specialized auditing agents (SQL N+1 detection, API performance profiling) that surface issues at PR time, shifting quality left and reducing production regressions</li>
+  <li>Defined the team's AI pair-programming standards by authoring architecture-aware coding instructions for multiple repositories, ensuring AI-generated code aligns with team conventions and reducing reviewer burden</li>
+</ul>
+
+<div class="subsection">BuildingGraph.Bionic: Platform Evolution &amp; Security Architecture</div>
+<ul>
+  <li>Led the Permission Groups (ABAC) migration. Coordinated across backend, frontend, and QA to replace the legacy authorization model across every API endpoint and UI view, unblocking a major customer requirement for granular access control</li>
+  <li>Identified and resolved a noisy-neighbor problem that had been causing cascading tenant slowdowns. Designed rate limiter middleware with tenant/user partitioning that eliminated the issue</li>
+  <li>Created EventHubManager and IotHubManager as reusable infrastructure services. Advocated for org-wide adoption, eliminating duplicated boilerplate across 4+ consuming projects and reducing onboarding time for new services</li>
+  <li>Drove a security hardening campaign (CSP, HSTS, BitSight remediation) in partnership with the security team, improving the organization's external security rating and closing audit findings</li>
+  <li>Established the team's quality culture: nightly integration test pipeline, SonarQube quality gates, and structured code review practices that reduced bug escape rate into QA</li>
+</ul>
+
+<div class="metrics">
+  <strong>Leadership Impact:</strong> Mentored 12 engineers through code review dialogues and pairing across 10 repositories &nbsp;|&nbsp; Educated 2 senior developers, 1 product owner, and 1 security advisor on platform architecture &nbsp;|&nbsp; Authored team coding standards, test strategy, and onboarding documentation adopted as the engineering baseline
+</div>
+
+<!-- Personal Projects -->
+<div class="company-row" style="margin-top: 8px;">
+  <span class="company">Personal Projects: AI &amp; Agentic Applications</span>
+  <span class="location">2025 – 2026</span>
+</div>
+
+<div class="subsection">EdgeReaper: AI-Powered Trading Signal Platform</div>
+<ul>
+  <li>Built an LLM-integrated pre-market gap trading system with autonomous analysis: GPT-4o reasoning engine, RAG pipeline with Qdrant vector DB for historical analog search, and weighted signal aggregation</li>
+  <li>Implemented trading bot with paper trading (Alpaca Markets API), real-time SignalR status broadcasts, and background worker orchestration using .NET 10, Clean Architecture/CQRS, and OpenTelemetry</li>
+</ul>
+<div class="subsection">ProgressFlow: Multi-Tenant SaaS with Facial Recognition</div>
+<ul>
+  <li>Integrated facial recognition (face-api.js) for touchless kiosk check-in; built with .NET 10, React 19, PostgreSQL, Keycloak OAuth2/OIDC, Terraform, and .NET Aspire</li>
+</ul>
+
+<!-- Payscale -->
+<div class="company-row">
+  <span class="company">Payscale (formerly Payfactors)</span>
+  <span class="location">Burlington, MA</span>
+</div>
+<div class="title-row">
+  <span class="jobtitle">Software Development Engineer</span>
+  <span class="dates">September 2019 – April 2021</span>
+</div>
+<ul>
+  <li>Architected an asynchronous antivirus scanning service for user uploads, eliminating a blocking security gap that had been flagged in a penetration test</li>
+  <li>Designed integration APIs for third-party compensation data providers, enabling customers to benchmark salary data without leaving the platform</li>
+  <li>Migrated legacy ASP pages to Angular with NgRx, improving page load times and enabling the team to retire a legacy codebase</li>
+</ul>
+
+<!-- Philips -->
+<div class="company-row">
+  <span class="company">Philips</span>
+  <span class="location">Andover, MA</span>
+</div>
+<div class="title-row">
+  <span class="jobtitle">Software Development Engineer</span>
+  <span class="dates">June 2018 – September 2019</span>
+</div>
+<ul>
+  <li>Delivered full-stack features (C#/.NET, Angular, MS SQL) across a distributed healthcare platform used by clinical teams for patient monitoring</li>
+</ul>
+
+<!-- Changsha -->
+<div class="company-row">
+  <span class="company">Changsha Active Network Technology Co., Ltd</span>
+  <span class="location">Changsha, China</span>
+</div>
+<div class="title-row">
+  <span class="jobtitle">Software Engineering Intern</span>
+  <span class="dates">February 2018</span>
+</div>
+<ul>
+  <li>Developed convolutional neural networks in Python with Keras and TensorFlow</li>
+</ul>
+
+<!-- Lindt -->
+<div class="company-row">
+  <span class="company">Lindt &amp; Sprüngli (USA), Inc. (Lindt Chocolate)</span>
+  <span class="location">Stratham, NH</span>
+</div>
+<div class="title-row">
+  <span class="jobtitle">Python Developer &amp; Import/Export Compliance Planner</span>
+  <span class="dates">May 2015 – June 2018</span>
+</div>
+<ul>
+  <li>Architected a Twitter sentiment analysis system in Python for customer insight</li>
+  <li>Project lead for business intelligence analytics practicum with University of New Hampshire</li>
+</ul>
+
+<!-- ==================== EDUCATION ==================== -->
+<h1>Education</h1>
+<div class="edu-row">
+  <span>Boston University</span>
+  <span>Boston, MA</span>
+</div>
+<div class="edu-detail">
+  <span class="degree">Master of Science, Software Development</span>
+</div>
+
+<div class="edu-row" style="margin-top: 4px;">
+  <span>Salem State University</span>
+  <span>Salem, MA</span>
+</div>
+<div class="edu-detail">
+  <span class="degree">Bachelor of Science, International Business</span>
+</div>
+<div style="padding-left: 7px; font-size: 10pt;">Minor: Political Science, Geopolitics</div>
+
+</body>
+</html>
